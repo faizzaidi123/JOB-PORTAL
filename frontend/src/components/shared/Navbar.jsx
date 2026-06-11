@@ -63,7 +63,8 @@ const Navbar = () => {
                             <Popover>
                                 <PopoverTrigger asChild>
                                     <Avatar className="cursor-pointer">
-                                        <AvatarImage src={user?.profile?.profilePhoto} alt="@shadcn" />
+                                        <img src="src\assets\B612_20250515_002105_550.jpg"  alt="" />
+                                        {/* <AvatarImage src={user?.profile?.profilePhoto} alt="@shadcn" /> */}
                                     </Avatar>
                                 </PopoverTrigger>
                                 <PopoverContent className="w-80">
